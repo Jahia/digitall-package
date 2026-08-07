@@ -167,7 +167,7 @@
         <dependency>
             <groupId>org.jahia.modules</groupId>
             <artifactId>legacy-default-components</artifactId>
-            <version>1.0.0</version>
+            <version>1.2.0</version>
         </dependency>
     </dependencies>
     <build>
